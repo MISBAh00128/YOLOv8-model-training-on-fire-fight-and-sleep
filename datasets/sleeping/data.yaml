@@ -1,0 +1,12 @@
+names:
+- sleeping
+nc: 1
+roboflow:
+  license: Private
+  project: sleeping-pwwzd
+  url: https://universe.roboflow.com/har-8wfza/sleeping-pwwzd/dataset/1
+  version: 1
+  workspace: har-8wfza
+test: ../test/images
+train: ../train/images
+val: ../valid/images

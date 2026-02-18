@@ -1,0 +1,13 @@
+names:
+- Fight
+- Normal
+nc: 2
+roboflow:
+  license: CC BY 4.0
+  project: fight-detection-osqmq
+  url: https://universe.roboflow.com/basketball-vmhkc/fight-detection-osqmq/dataset/1
+  version: 1
+  workspace: basketball-vmhkc
+test: ../test/images
+train: ../train/images
+val: ../valid/images

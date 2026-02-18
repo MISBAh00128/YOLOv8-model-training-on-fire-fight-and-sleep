@@ -1,0 +1,15 @@
+names:
+- fire
+- light
+- no-fire
+- smoke
+nc: 4
+roboflow:
+  license: Public Domain
+  project: fire-detection-rsqrr
+  url: https://universe.roboflow.com/leilamegdiche/fire-detection-rsqrr/dataset/1
+  version: 1
+  workspace: leilamegdiche
+test: ../test/images
+train: ../train/images
+val: ../valid/images

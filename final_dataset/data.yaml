@@ -1,0 +1,5 @@
+train: ./final_dataset/images/train
+val: ./final_dataset/images/val
+
+nc: 3
+names: ['fire', 'fighting', 'sleeping']
